@@ -1,0 +1,6 @@
+numpy==1.26.4
+mediapipe==0.10.21
+opencv-contrib-python==4.9.0.80
+django==3.2
+Pillow
+mysqlclient
