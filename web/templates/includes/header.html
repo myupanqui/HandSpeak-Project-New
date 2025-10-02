@@ -1,0 +1,28 @@
+{% load static %}
+    <div class="site-header">
+
+        <p class="h-logo">
+            <a href="/"><img src="{% static 'img/handspeak.png' %}" alt="HandSpeak"></a>
+        </p><div class="h-shop">
+
+            <ul class="h-nav" style="list-style: none; display: inline-flex; gap: 50px; margin: 0 0 0 250px; padding: 0;">
+                <li><a href="/" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Inicio</a></li>
+                <li><a href="/nosotros" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Nosotros</a></li>
+                <li><a href="/contactanos" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Contáctanos</a></li>
+                <li class="h-nav-login"><a href="/login" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Intérprete</a></li> 
+            </ul>
+            
+            <ul class="h-shop-links">
+                
+                <li class="h-shop-icon h-profile" style="margin-left: 875px;">
+                    <a href="auth.html" title="Mi Cuenta">
+                        <i class="ion-android-person"></i>
+                    </a>
+                    <ul class="h-profile-links">
+                        <li><a href="/login">Login / Registro</a></li>
+                        <li><a href="/logout">Logout</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
