@@ -1,0 +1,159 @@
+{% load static %}
+<!-- QueHacemos.html -->
+
+<section class="impact-section" id="impacto">
+  <h2>Buscando Crear Cambios</h2>
+  <p>
+    A través de nuestra labor, son más de <strong>80,000 vidas beneficiadas</strong> en nuestra comunidad,
+    donde dejamos una huella positiva para construir una sociedad más inclusiva, consciente y solidaria.
+  </p>
+
+  <div class="impact-stats">
+    <!-- Personas beneficiadas -->
+    <div class="impact-item">
+      <img src="{% static 'img/beneficiario.png' %}" alt="Personas beneficiadas" class="impact-icon-img">
+      <h2 class="number" data-target="80000">+ 0</h2>
+      <p>Personas beneficiadas<br>en nuestra comunidad</p>
+    </div>
+
+    <!-- Proyectos inclusivos -->
+    <div class="impact-item">
+      <img src="{% static 'img/inclusion.png' %}" alt="Proyectos inclusivos" class="impact-icon-img">
+      <h2 class="number" data-target="15">+ 0</h2>
+      <p>Proyectos inclusivos<br>desarrollados</p>
+    </div>
+
+    <!-- Voluntarios colaborando -->
+    <div class="impact-item">
+      <img src="{% static 'img/caridad.png' %}" alt="Voluntarios colaborando" class="impact-icon-img">
+      <h2 class="number" data-target="250">+ 0</h2>
+      <p>Voluntarios colaborando<br>con HandSpeak</p>
+    </div>
+  </div>
+</section>
+
+<style>
+/* 🔷 Sección principal */
+.impact-section {
+  text-align: center;
+  padding: 30px 30px 90px;
+  max-width: 1200px;
+  margin: 20px auto;
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🔷 Título principal con degradado */
+.impact-section h2 {
+  font-size: 2.8rem;
+  background: linear-gradient(90deg, #007bff, #00c9a7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* 🔷 Descripción */
+.impact-section p {
+  max-width: 850px;
+  margin: 0 auto 70px;
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🔷 Contenedor de métricas */
+.impact-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 280px;
+  flex-wrap: wrap;
+}
+
+/* 🔷 Bloque individual */
+.impact-item {
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.impact-item:hover {
+  transform: translateY(-8px);
+}
+
+/* 🔷 Imagen ícono */
+.impact-icon-img {
+  width: 160px;
+  height: 160px;
+  margin-bottom: 25px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* 🔷 Números grandes con efecto brillante */
+.number {
+  font-size: 3.6rem;
+  font-weight: 700;
+  color: #007bff;
+  background: linear-gradient(90deg, #007bff, #00c9a7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 3px 10px rgba(0, 123, 255, 0.2);
+  margin-bottom: 10px;
+  animation: shine 3s infinite linear;
+}
+
+@keyframes shine {
+  0% { text-shadow: 0 0 10px rgba(0, 123, 255, 0.3); }
+  50% { text-shadow: 0 0 25px rgba(0, 201, 167, 0.6); }
+  100% { text-shadow: 0 0 10px rgba(0, 123, 255, 0.3); }
+}
+
+/* 🔷 Texto debajo del número */
+.impact-item p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.4;
+}
+</style>
+
+<script>
+// 🎯 Función para animar los contadores
+function animateCounter(element, target) {
+  let start = 0;
+  const duration = 2000; // 2 segundos
+  const increment = target / (duration / 20);
+
+  const counter = setInterval(() => {
+    start += increment;
+    if (start >= target) {
+      element.textContent = `+ ${target.toLocaleString('es-ES')}`;
+      clearInterval(counter);
+    } else {
+      element.textContent = `+ ${Math.floor(start).toLocaleString('es-ES')}`;
+    }
+  }, 20);
+}
+
+// 🎯 Detecta cuando la sección entra en vista
+const section = document.querySelector('#impacto');
+const numbers = document.querySelectorAll('.number');
+let hasAnimated = false;
+
+const observer = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting && !hasAnimated) {
+    numbers.forEach(num => {
+      const target = parseInt(num.getAttribute('data-target'));
+      animateCounter(num, target);
+    });
+    hasAnimated = true; // evita que se repita
+  }
+}, { threshold: 0.5 }); // se activa cuando el 50% de la sección es visible
+
+observer.observe(section);
+</script>

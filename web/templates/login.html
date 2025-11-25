@@ -1,60 +1,80 @@
 {% extends 'layout.html' %}
+{% load static %}
 {% block content %}
-    <h1 class="maincont-ttl">Registration / Login</h1>
-    <ul class="b-crumbs">
-        <li><a href="index.html">Home</a></li>
-        <li>Registration & Login</li>
-    </ul>                                                <article class="page-cont">
+
+<h1 class="maincont-ttl">Login</h1>
+<ul class="b-crumbs">
+    <li><a href="{% url 'web:index' %}">Home</a></li>
+    <li>Login</li>
+</ul>
+
+<article class="page-cont">
     <div class="page-styling">
+        <div class="auth-wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap;">
 
-
-        <div class="auth-wrap">
-            <div class="auth-col">
-                <h2>Login</h2>
+            <!-- 🟢 Columna izquierda: Formulario -->
+            <div class="auth-col" style="flex: 1; min-width: 300px; margin-left: 60px;">
+                <h2>Iniciar Sesión</h2>
                 <form method="post" class="login" action="{% url 'web:loginUsuario' %}">
                     {% csrf_token %}
                     <p>
                         <label for="username">E-mail <span class="required">*</span></label>
-                        <input type="text" id="username" name="usuario">
+                        <input type="text" id="username" name="usuario" required>
                     </p>
                     <p>
                         <label for="password">Password <span class="required">*</span></label>
-                        <input type="password" id="password" name="password">
+                        <input type="password" id="password" name="password" required>
                     </p>
                     <p class="auth-submit">
                         <input type="submit" value="Login">
                         <input type="checkbox" id="rememberme" value="forever">
                         <label for="rememberme">Remember me</label>
                     </p>
-                    <p>
-                        <label for="alert-danger"> {{error}}</label>
-                    </p>
+
+                    {% if mensajeError %}
+                        <p style="color:red;">{{ mensajeError }}</p>
+                    {% endif %}
+
                     <p class="auth-lost_password">
                         <a href="#">Lost your password?</a>
                     </p>
+                    <p>¿No tienes cuenta? <a href="{% url 'web:crearCuenta' %}">Regístrate aquí</a></p>
                 </form>
             </div>
-            <div class="auth-col">
-                <h2>Registro</h2>
-                <form method="post" class="register" action="{% url 'web:crearUsuario' %}">
-                    {% csrf_token %}
-                    <p>
-                        <label for="reg_email">Email <span class="required">*</span></label>
-                        <input type="email" id="reg_email" name="nuevoUsuario">
-                    </p>
-                    <p>
-                        <label for="reg_password">Password <span class="required">*</span></label>
-                        <input type="password" id="reg_password" name="nuevoPassword">
-                    </p>
-                    <p class="auth-submit">
-                        <input type="submit" value="Crear Cuenta">
-                    </p>
-                </form>
+
+            <!-- 🟣 Columna derecha: Imagen -->
+            <div class="auth-image" style="flex: 1; text-align: center; min-width: 300px;">
+                <img src="{% static 'img/ilustracion-inicio-sesion-contrasena-seguros-procesamiento-3d_107791-16640.jpg' %}"
+                    alt="Login Image"
+                    class="float-3d"
+                    style="max-width: 100%; height: auto; border-radius: 15px;">
             </div>
         </div>
-
-
     </div>
 </article>
+
+<!-- 🎨 Animación -->
+<style>
+@keyframes float-3d {
+    0%, 100% {
+        transform: rotateY(0deg) translateY(0);
+    }
+    25% {
+        transform: rotateY(10deg) translateY(-10px);
+    }
+    50% {
+        transform: rotateY(0deg) translateY(0);
+    }
+    75% {
+        transform: rotateY(-10deg) translateY(10px);
+    }
+}
+
+.float-3d {
+    animation: float-3d 5s ease-in-out infinite;
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease;
+}
+</style>
 
 {% endblock %}

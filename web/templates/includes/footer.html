@@ -1,21 +1,62 @@
 {% load static %}
-<div class="container-fluid blog-sb-widgets page-styling site-footer">
+<div class="container-fluid blog-sb-widgets page-styling site-footer" 
+     style="background:#f9f9f9; padding:40px 0; border-top:1px solid #ddd; overflow-x:hidden;">
     <div class="row">
-        <div class="col-sm-12 col-md-6 widget f-logo-wrap">
-            
-            <div style="display: flex; align-items: center; gap: 35px; margin-left: 100px;">
+
+        <!-- Columna Izquierda (Logo + Texto + Botón) -->
+        <div class="col-sm-12 col-md-4 widget f-logo-wrap" style="padding-left:90px;">
+            <div style="display: flex; align-items: center; gap: 25px; margin-bottom: 20px;">
                 <a href="index.html" class="f-logo">
                     <img src="{% static 'img/CorreoImagen.png' %}" 
                          alt="Logo de la empresa" 
-                         style="max-height:220px; height:auto; width:auto;">
+                         style="max-height:100px; height:auto; width:auto;">
                 </a>
-                <p style="margin: 0; font-size: 20px;">
-                    Si deseas ser parte de HandSpeak y recibir información, 
-                    déjanos tu correo ahora mismo.
+                <p style="margin: 0; font-size: 16px; color:#333;">
+                    Si deseas ser parte de <br>
+                    HandSpeak y recibir <br>
+                    información, déjanos tu <br>
+                    correo ahora mismo.
                 </p>
             </div>
-            
-            <button class="btn callback" style="margin-top: 30px; display: block; margin-left: auto; margin-right: auto;">Contacto</button>
+            <button class="btn btn-primary" 
+                    style="margin-top: 10px; border-radius: 8px; padding:10px 20px; margin-left:100px;">
+                Contacto
+            </button>
         </div>
+
+        <!-- Columna Información -->
+        <div class="col-sm-12 col-md-2 widget">
+            <h5 style="font-weight:bold; margin-bottom:15px;">📁 Información</h5>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.8;">
+                <li><a href="{% url 'web:terminosServicio' %}">Términos de servicio</a></li>
+                <li><a href="{% url 'web:politicaPrivacidad' %}">Política de privacidad</a></li>
+                <li><a href="{% url 'web:avisoLegal' %}">Aviso legal</a></li>
+                <li><a href="{% url 'web:preguntasFrecuentes' %}">Preguntas frecuentes (FAQ)</a></li>
+                <li><a href="{% url 'web:contacto' %}">Contacto</a></li>
+                <li><a href="{% url 'web:soporteTecnico' %}">Soporte técnico</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna Recursos útiles -->
+        <div class="col-sm-12 col-md-3 widget">
+            <h5 style="font-weight:bold; margin-bottom:15px;">🧾 Recursos útiles</h5>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.8;">
+                <li><a href="{% url 'web:metodosDePago' %}">Métodos de pago</a></li>
+                <li><a href="{% url 'web:garantiaProductoServicio' %}">Garantía de productos o servicios</a></li>
+                <li><a href="{% url 'web:seguridadDelSitio' %}">Seguridad del sitio</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna Ayuda y soporte -->
+        <div class="col-sm-12 col-md-3 widget">
+            <h5 style="font-weight:bold; margin-bottom:15px;">🧠 Ayuda y soporte</h5>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.8;">
+                <li><a href="{% url 'web:centroDeAyuda' %}">Centro de ayuda</a></li>
+                <li><a href="{% url 'web:estadoDelServicio' %}">Estado del servicio</a></li>
+                <li><a href="{% url 'web:guiasDeUso' %}">Guías de uso</a></li>
+                <li><a href="{% url 'web:recomendacionesNuevosUsuarios' %}">Recomendaciones para nuevos usuarios</a></li>
+            </ul>
+        </div>
+
     </div>
 </div>

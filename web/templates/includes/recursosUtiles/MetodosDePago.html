@@ -1,0 +1,32 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<div class="section-wrap" style="max-width: 900px; margin: 50px auto; padding: 40px; background-color: #fff; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1); line-height: 1.8;">
+    <h1 style="text-align:center; color:#0b1d3c; margin-bottom: 40px;">Métodos de Pago HandSpeak</h1>
+
+    <p style="margin-bottom: 20px;">En <strong>HandSpeak</strong> ofrecemos diversas opciones de pago seguras y confiables, diseñadas para brindarte comodidad y tranquilidad al adquirir nuestros productos o servicios. A continuación, detallamos las principales formas de pago disponibles:</p>
+
+    <h2 style="margin-top:30px; margin-bottom:15px;">1. Tarjetas de Crédito y Débito</h2>
+    <p style="margin-bottom:20px;">Aceptamos las principales tarjetas de crédito y débito, tanto nacionales como internacionales. Todas las transacciones se procesan mediante pasarelas de pago certificadas y seguras, garantizando la protección de tus datos financieros.</p>
+
+    <h2 style="margin-top:30px; margin-bottom:15px;">2. Transferencias Bancarias</h2>
+    <p style="margin-bottom:20px;">Puedes realizar pagos mediante transferencia bancaria a nuestra cuenta oficial. Una vez completada la transferencia, envíanos el comprobante a nuestro correo electrónico de soporte para que podamos confirmar tu pago de manera rápida y eficiente.</p>
+
+    <h2 style="margin-top:30px; margin-bottom:15px;">3. Pagos en Línea</h2>
+    <p style="margin-bottom:20px;">Integramos plataformas de pago en línea reconocidas, como <strong>PayPal</strong> y <strong>MercadoPago</strong>, entre otros proveedores confiables. Esta opción permite realizar transacciones rápidas y seguras desde tu computadora o dispositivo móvil.</p>
+
+    <h2 style="margin-top:30px; margin-bottom:15px;">4. Pagos en Efectivo</h2>
+    <p style="margin-bottom:20px;">Si prefieres pagar en efectivo, puedes hacerlo en nuestros puntos autorizados. Para conocer la lista de ubicaciones disponibles, consulta nuestra sección de <a href="{% url 'web:metodosDePago' %}">puntos de pago</a>.</p>
+
+    <h2 style="margin-top:30px; margin-bottom:15px;">Seguridad de los Pagos</h2>
+    <p style="margin-bottom:20px;">Todos los pagos realizados a través de <strong>HandSpeak</strong> están protegidos mediante cifrado SSL y protocolos de seguridad avanzados, asegurando la confidencialidad y protección de tu información financiera.</p>
+
+    <h2 style="margin-top:30px; margin-bottom:15px;">Contacto para Consultas de Pago</h2>
+    <p style="margin-bottom:10px;">Si tienes alguna duda o inconveniente relacionado con el pago, puedes contactarnos mediante:</p>
+    <ul style="margin-bottom:20px; padding-left:20px;">
+        <li>Correo electrónico: <a href="mailto:soporte@handspeak.com">soporte@handspeak.com</a></li>
+        <li>Teléfono: +51 987 654 321</li>
+    </ul>
+</div>
+{% endblock %}

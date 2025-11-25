@@ -1,0 +1,56 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<div class="service-status-page">
+    <div class="service-status-content">
+        <h2 style="text-align: center; margin-bottom: 30px; color: #0b1d3c;">
+            Estado del Servicio HandSpeak
+        </h2>
+
+        <p>En HandSpeak, nos comprometemos a ofrecer un servicio confiable y transparente. Aquí podrás consultar el estado actual de nuestras plataformas, sistemas y servicios, incluyendo posibles interrupciones, mantenimientos programados y actualizaciones importantes.</p>
+
+        <p><strong>Monitoreo del sistema</strong></p>
+        <p>Mantenemos un monitoreo constante de todos nuestros servicios para garantizar disponibilidad, rendimiento y seguridad. En caso de detectar fallas o incidencias, nuestro equipo técnico trabaja de manera inmediata para resolverlas.</p>
+
+        <p><strong>Mantenimientos programados</strong></p>
+        <p>Periódicamente realizamos mantenimientos planificados para mejorar nuestros sistemas y servicios. Estas tareas pueden implicar breves interrupciones. Los usuarios serán notificados con anticipación sobre la fecha y hora de cada mantenimiento.</p>
+
+        <p><strong>Actualizaciones y mejoras</strong></p>
+        <p>Implementamos actualizaciones de software y mejoras en la plataforma para optimizar la experiencia del usuario. Siempre buscamos minimizar cualquier impacto en la disponibilidad del servicio.</p>
+
+        <p><strong>Incidencias y reportes</strong></p>
+        <p>Si experimentas algún problema o interrupción, puedes reportarlo a nuestro equipo de soporte a través del correo electrónico <a href="mailto:soporte@handspeak.com">soporte@handspeak.com</a>. Nuestro equipo responderá y trabajará para solucionar el inconveniente a la brevedad.</p>
+
+        <p><strong>Transparencia y comunicación</strong></p>
+        <p>Nos comprometemos a mantener informados a nuestros usuarios sobre cualquier incidencia que afecte la disponibilidad del servicio, así como sobre las acciones tomadas para resolverla.</p>
+    </div>
+</div>
+
+<style>
+.service-status-page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 15px;
+}
+
+.service-status-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.service-status-content h2 {
+    color: #0b1d3c;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.service-status-content p {
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+</style>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<section class="interprete-section">
+  <div class="interprete-container">
+    <div class="camera-box">
+      <img id="output" src="{% url 'web:video_feed' %}" width="640" height="480" style="border-radius:10px; border:2px solid #ccc;">
+    </div>
+
+    <div class="resultado-box">
+      <h2>Interpretación en vivo</h2>
+      <p id="resultado">Mostrando señas...</p>
+      <p id="camStatus" style="color:red; margin-top:10px;"></p>
+    </div>
+  </div>
+</section>
+{% endblock %}

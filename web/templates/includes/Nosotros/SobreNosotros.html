@@ -1,0 +1,77 @@
+{% load static %}
+<!-- SobreNosotros.html -->
+
+<section class="nosotros-section">
+  <div class="nosotros-content">
+    <div class="nosotros-text">
+      <h1 class="nosotros-title">Sobre Nosotros</h1>
+      <p class="nosotros-paragraph">
+        <strong>HandSpeak</strong> es un proyecto enfocado en derribar las barreras de comunicación
+        entre personas sordas y oyentes, utilizando tecnologías de inteligencia artificial
+        y reconocimiento de gestos.  
+        <br><br>
+        Nuestro compromiso es crear una herramienta accesible, educativa e inclusiva que
+        ayude a fortalecer la comunicación y fomentar la empatía en la sociedad.
+      </p>
+    </div>
+    <div class="nosotros-image">
+      <img src="{% static 'img/Nosotros.png' %}" alt="Equipo HandSpeak">
+    </div>
+  </div>
+</section>
+
+<style>
+.nosotros-section {
+  margin-bottom: 60px;
+  padding: 60px 40px;
+  background: transparent;
+}
+
+.nosotros-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.nosotros-text {
+  flex: 1 1 500px;
+}
+
+.nosotros-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #007bff, #00c9a7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.nosotros-paragraph {
+  font-size: 1.2rem;
+  color: #333;
+  max-width: 600px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.nosotros-image {
+  flex: 1 1 380px;
+  text-align: center;
+}
+
+.nosotros-image img {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 20px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>

@@ -1,0 +1,62 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<div class="security-page">
+    <div class="security-content">
+        <h2 style="text-align: center; margin-bottom: 30px; color: #0b1d3c;">
+            Seguridad del Sitio HandSpeak
+        </h2>
+
+        <p>En HandSpeak nos tomamos muy en serio la seguridad de nuestro sitio web y de los datos de nuestros usuarios. Implementamos medidas técnicas, administrativas y físicas para proteger la información personal y garantizar la integridad de nuestros servicios.</p>
+
+        <p><strong>Protección de datos</strong></p>
+        <p>Todos los datos proporcionados por los usuarios se almacenan de manera segura utilizando protocolos de cifrado avanzados (SSL/TLS). Nuestro sistema garantiza que la información personal, financiera y de contacto permanezca confidencial y protegida contra accesos no autorizados.</p>
+
+        <p><strong>Medidas de seguridad técnica</strong></p>
+        <p>Aplicamos firewalls, sistemas de detección de intrusos, monitoreo constante de servidores y actualizaciones periódicas de software para minimizar riesgos de vulnerabilidades. Todas las conexiones al sitio están protegidas mediante cifrado SSL, asegurando que los datos transmitidos estén seguros.</p>
+
+        <p><strong>Seguridad de pagos</strong></p>
+        <p>Las transacciones realizadas en HandSpeak a través de nuestras pasarelas de pago están protegidas por protocolos de seguridad certificados. No almacenamos información sensible de tarjetas de crédito en nuestros servidores.</p>
+
+        <p><strong>Responsabilidad del usuario</strong></p>
+        <p>Los usuarios son responsables de mantener la confidencialidad de sus credenciales de acceso. Recomendamos usar contraseñas seguras y no compartirlas con terceros. Cualquier actividad realizada con tu cuenta será responsabilidad del titular de la misma.</p>
+
+        <p><strong>Actualizaciones y monitoreo</strong></p>
+        <p>El equipo de HandSpeak realiza monitoreo continuo y actualizaciones periódicas de seguridad para prevenir accesos no autorizados, ataques informáticos y cualquier tipo de vulnerabilidad que pueda afectar la plataforma.</p>
+
+        <p><strong>Notificación de incidentes</strong></p>
+        <p>En caso de detectarse un incidente de seguridad que pueda afectar la información de los usuarios, HandSpeak notificará oportunamente a los afectados a través de correo electrónico y tomará medidas correctivas inmediatas.</p>
+
+        <p><strong>Contacto de seguridad</strong></p>
+        <p>Si tienes alguna inquietud sobre la seguridad de nuestro sitio, vulnerabilidades o necesitas reportar un incidente, puedes contactarnos a través de nuestro correo de soporte: <a href="mailto:soporte@handspeak.com">soporte@handspeak.com</a>.</p>
+    </div>
+</div>
+
+<style>
+.security-page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 15px;
+}
+
+.security-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.security-content h2 {
+    color: #0b1d3c;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.security-content p {
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+</style>
+{% endblock %}

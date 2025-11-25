@@ -1,0 +1,100 @@
+{% load static %}
+
+<section class="home-section">
+    <h2 class="section-title">Fases del Proyecto HandSpeak</h2>
+    <div class="phases-container">
+        <div class="phase">
+            <h3>FASE 1</h3>
+            <div class="phase-icon">🔍</div>
+            <p><strong>Auditoría y accesibilidad</strong></p>
+            <p>Analizamos el estado actual del proyecto, los usuarios y las herramientas disponibles para detectar mejoras.</p>
+        </div>
+        <div class="phase">
+            <h3>FASE 2</h3>
+            <div class="phase-icon">🎯</div>
+            <p><strong>Objetivos y estrategia</strong></p>
+            <p>Identificamos las necesidades principales de comunicación y accesibilidad para los usuarios.</p>
+        </div>
+        <div class="phase">
+            <h3>FASE 3</h3>
+            <div class="phase-icon">🧩</div>
+            <p><strong>Diseño y desarrollo</strong></p>
+            <p>Creamos un entorno digital intuitivo que facilite la interacción y mejore la experiencia del usuario.</p>
+        </div>
+        <div class="phase">
+            <h3>FASE 4</h3>
+            <div class="phase-icon">💻</div>
+            <p><strong>Implementación y pruebas</strong></p>
+            <p>Diseñamos una interfaz moderna y accesible, alineada con los estándares tecnológicos actuales.</p>
+        </div>
+    </div>
+</section>
+
+<style>
+.home-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* 🔹 Título principal con degradado y más separación */
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 100px; /* 🔹 aumenté de 60px a 100px */
+    font-weight: 700;
+    background: linear-gradient(90deg, #007bff, #00c9a7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 1px;
+}
+
+/* Contenedor horizontal */
+.phases-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 80px; /* espacio entre fases */
+    flex-wrap: nowrap;
+    overflow-x: visible; /* 🔹 antes era auto, ahora quitamos la barra */
+    padding: 0 20px;
+}
+
+/* Tarjeta individual */
+.phase {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    width: 230px;
+    min-width: 230px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    flex-shrink: 0;
+}
+
+.phase:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Subtítulos de fase */
+.phase h3 {
+    color: #007bff;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* Ícono */
+.phase-icon {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Texto de descripción */
+.phase p {
+    text-align: center;
+    color: #444;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+</style>

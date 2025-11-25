@@ -1,0 +1,63 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<div class="help-page">
+    <div class="help-content">
+        <h2 style="text-align: center; margin-bottom: 30px; color: #0b1d3c;">
+            Centro de Ayuda HandSpeak
+        </h2>
+
+        <p>Bienvenido al Centro de Ayuda de HandSpeak. Aquí encontrarás información útil, guías y respuestas a las dudas más frecuentes sobre nuestros servicios, productos y funcionalidades de la plataforma.</p>
+
+        <p><strong>Recursos disponibles</strong></p>
+        <p>En esta sección podrás acceder a:</p>
+        <ul>
+            <li>Guías paso a paso para utilizar nuestros servicios.</li>
+            <li>Preguntas frecuentes (FAQ) con respuestas rápidas.</li>
+            <li>Información sobre métodos de pago, seguridad y garantías.</li>
+            <li>Contacto con nuestro equipo de soporte para consultas específicas.</li>
+        </ul>
+
+        <p><strong>Soporte personalizado</strong></p>
+        <p>Si no encuentras la respuesta que buscas, puedes comunicarte con nuestro equipo de soporte técnico. Nuestro personal estará encantado de asistirte para resolver cualquier inconveniente o aclarar tus dudas.</p>
+
+        <p><strong>Consejos y recomendaciones</strong></p>
+        <p>Te recomendamos revisar periódicamente esta sección, ya que actualizamos la información y agregamos nuevas guías para que tu experiencia con HandSpeak sea más fácil, segura y satisfactoria.</p>
+
+        <p><strong>Contacto</strong></p>
+        <p>Para consultas directas, envíanos un correo electrónico a <a href="mailto:soporte@handspeak.com">soporte@handspeak.com</a> y nuestro equipo de atención responderá a la brevedad.</p>
+    </div>
+</div>
+
+<style>
+.help-page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 15px;
+}
+
+.help-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.help-content h2 {
+    color: #0b1d3c;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.help-content p, .help-content ul {
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.help-content ul li {
+    margin-bottom: 10px;
+}
+</style>
+{% endblock %}

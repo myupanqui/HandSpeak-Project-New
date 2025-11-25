@@ -1,0 +1,185 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<div class="section-wrap">
+    <h2 style="text-align: center; margin-bottom: 30px;">Preguntas Frecuentes (FAQ) de HandSpeak</h2>
+
+    <div class="accordion">
+        <div class="accordion-item">
+            <button class="accordion-button active">1. ¿Qué es HandSpeak?</button>
+            <div class="accordion-content" style="display: block;">
+                <p>HandSpeak es una plataforma digital que permite a nuestros usuarios acceder a servicios de aprendizaje de lenguaje de señas, recursos educativos y herramientas interactivas para mejorar la comunicación con personas sordas o con dificultades auditivas.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">2. ¿Cómo puedo registrarme?</button>
+            <div class="accordion-content">
+                <p>Para registrarte en HandSpeak, haz clic en el botón de "Registrarse" en la esquina superior derecha, completa el formulario con tu información personal y sigue las instrucciones enviadas a tu correo electrónico para activar tu cuenta.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">3. ¿Es gratuito usar HandSpeak?</button>
+            <div class="accordion-content">
+                <p>HandSpeak ofrece contenido gratuito básico. Algunos cursos avanzados o servicios premium pueden requerir suscripción o pago adicional. Siempre se indicará claramente si un servicio es de pago.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">4. ¿Cómo puedo restablecer mi contraseña?</button>
+            <div class="accordion-content">
+                <p>Si olvidaste tu contraseña, haz clic en "Olvidé mi contraseña" en la página de inicio de sesión. Recibirás un correo electrónico con instrucciones para crear una nueva contraseña.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">5. ¿Puedo cancelar mi cuenta?</button>
+            <div class="accordion-content">
+                <p>Sí, puedes solicitar la cancelación de tu cuenta en cualquier momento. Contacta con nuestro soporte a través de soporte@handspeak.com y se procesará tu solicitud según la Política de Privacidad y los Términos de Servicio.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">6. ¿Cómo protege HandSpeak mi información personal?</button>
+            <div class="accordion-content">
+                <p>La privacidad de nuestros usuarios es prioritaria. Toda la información personal se maneja conforme a nuestra Política de Privacidad, con medidas técnicas y administrativas para proteger tus datos.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">7. ¿Dónde puedo encontrar más ayuda?</button>
+            <div class="accordion-content">
+                <p>Si no encuentras respuesta a tu pregunta, puedes contactar con nuestro equipo de soporte enviando un correo electrónico a soporte@handspeak.com o accediendo al Centro de Ayuda disponible en la plataforma.</p>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">8. ¿Puedo usar HandSpeak en dispositivos móviles?</button>
+            <div class="accordion-content">
+                <p>Sí, HandSpeak es compatible con navegadores móviles modernos. No es necesario instalar una aplicación adicional, aunque algunas funciones pueden variar según el dispositivo.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">9. ¿Cómo puedo actualizar mi información personal?</button>
+            <div class="accordion-content">
+                <p>Puedes actualizar tus datos en cualquier momento desde tu perfil de usuario. Simplemente inicia sesión, ve a la sección “Configuración” y edita la información que desees.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">10. ¿Qué debo hacer si olvido mi contraseña?</button>
+            <div class="accordion-content">
+                <p>En la página de inicio de sesión, haz clic en “Olvidé mi contraseña”. Recibirás instrucciones para restablecerla mediante tu correo electrónico registrado.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">11. ¿HandSpeak ofrece soporte en varios idiomas?</button>
+            <div class="accordion-content">
+                <p>Actualmente, HandSpeak está disponible en español e inglés. Próximamente se añadirán más idiomas según la demanda de los usuarios.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">12. ¿Cómo puedo reportar un problema técnico?</button>
+            <div class="accordion-content">
+                <p>Si encuentras errores o fallos técnicos, puedes enviarnos un reporte a soporte@handspeak.com con una descripción detallada del problema y, si es posible, capturas de pantalla.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-button">13. ¿HandSpeak es gratuito?</button>
+            <div class="accordion-content">
+                <p>HandSpeak ofrece funciones básicas gratuitas. Algunas funcionalidades avanzadas pueden requerir una suscripción o pago adicional, según los planes disponibles.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<style>
+.accordion {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #f7f7f7;
+}
+
+.accordion-button {
+    background-color: #ffffff; /* blanco */
+    color: #0b1d3c; /* texto azul oscuro */
+    cursor: pointer;
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+    width: 100%;
+    outline: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 5px 5px 0 0;
+}
+
+/* Solo hover cambia */
+.accordion-button:hover {
+    background-color: #f2f2f2;
+}
+
+/* Si quieres mantener el botón activo visible pero sin cambiar color */
+.accordion-button.active {
+    background-color: #ffffff; /* blanco también */
+    color: #0b1d3c; /* mismo color de texto */
+}
+
+.accordion-content {
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    background-color: #fff;
+}
+.accordion-content p {
+    margin: 15px 0;
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll('.accordion-button');
+
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            // Cerrar todas las respuestas excepto la que se va a abrir
+            buttons.forEach(btn => {
+                if(btn !== button) {
+                    btn.classList.remove('active');
+                    btn.nextElementSibling.style.maxHeight = null;
+                    btn.nextElementSibling.style.paddingTop = '0';
+                    btn.nextElementSibling.style.paddingBottom = '0';
+                }
+            });
+
+            // Alternar la respuesta del botón clickeado
+            const content = button.nextElementSibling;
+            button.classList.toggle('active');
+            if(content.style.maxHeight) {
+                content.style.maxHeight = null;
+                content.style.paddingTop = '0';
+                content.style.paddingBottom = '0';
+            } else {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                content.style.paddingTop = '15px';
+                content.style.paddingBottom = '15px';
+            }
+        });
+    });
+});
+</script>
+{% endblock %}

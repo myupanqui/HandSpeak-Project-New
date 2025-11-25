@@ -1,28 +1,125 @@
 {% load static %}
-    <div class="site-header">
-
-        <p class="h-logo">
-            <a href="/"><img src="{% static 'img/handspeak.png' %}" alt="HandSpeak"></a>
-        </p><div class="h-shop">
-
-            <ul class="h-nav" style="list-style: none; display: inline-flex; gap: 50px; margin: 0 0 0 250px; padding: 0;">
-                <li><a href="/" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Inicio</a></li>
-                <li><a href="/nosotros" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Nosotros</a></li>
-                <li><a href="/contactanos" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Contáctanos</a></li>
-                <li class="h-nav-login"><a href="/login" style="text-decoration: none; color: inherit; font-size: 22px; font-family: 'Poppins', sans-serif; font-weight: 700;">Intérprete</a></li> 
-            </ul>
-            
-            <ul class="h-shop-links">
-                
-                <li class="h-shop-icon h-profile" style="margin-left: 875px;">
-                    <a href="auth.html" title="Mi Cuenta">
-                        <i class="ion-android-person"></i>
-                    </a>
-                    <ul class="h-profile-links">
-                        <li><a href="/login">Login / Registro</a></li>
-                        <li><a href="/logout">Logout</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </div>
+<div class="site-header">
+    <!-- Logo -->
+    <div class="h-logo">
+        <a href="{% url 'web:index' %}">
+            <img src="{% static 'img/handspeak.png' %}" alt="HandSpeak">
+        </a>
     </div>
+
+    <!-- Menú principal -->
+    <nav class="h-nav-container">
+        <ul class="h-nav">
+            <li><a href="{% url 'web:index' %}">Inicio</a></li>
+            <li><a href="{% url 'web:nosotros' %}">Nosotros</a></li>
+            <li><a href="{% url 'web:contactanos' %}">Contáctanos</a></li>
+            <li>
+                {% if request.user.is_authenticated %}
+                    <a href="{% url 'web:interprete_vista' %}">Intérprete</a>
+                {% else %}
+                    <a href="{% url 'web:loginUsuario' %}">Intérprete</a>
+                {% endif %}
+</li>
+
+        </ul>
+
+        <!-- Iconos de usuario -->
+        <div class="h-shop-links">
+            {% if request.user.is_authenticated %}
+                <!-- Usuario logueado: lleva a Mi Cuenta -->
+                <a href="{% url 'web:cuentaUsuario' %}" title="Mi Cuenta">
+                    <i class="ion-android-person"></i>
+                </a>
+            {% else %}
+                <!-- Usuario no logueado: lleva al login -->
+                <a href="{% url 'web:loginUsuario' %}" title="Iniciar Sesión">
+                    <i class="ion-android-person"></i>
+                </a>
+            {% endif %}
+        </div>
+    </nav>
+</div>
+
+<style>
+/* Header general */
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+}
+
+/* Logo */
+.h-logo img {
+    height: 50px;
+}
+
+/* Contenedor del nav */
+.h-nav-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-left: -250px;
+}
+
+/* Menú principal */
+.h-nav {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.h-nav li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 22px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    display: block;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.h-nav li a:hover {
+    color: #007bff;
+    background: rgba(0, 123, 255, 0.1);
+}
+
+/* Iconos de usuario */
+.h-shop-links {
+    margin-left: 30px;
+}
+
+.h-shop-links a {
+    font-size: 24px;
+    color: #000;
+    display: block;
+    cursor: pointer;
+}
+
+.h-shop-links a:hover {
+    color: #007bff;
+}
+
+/* Responsivo: en móviles apila */
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .h-nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-left: 0;
+    }
+}
+</style>

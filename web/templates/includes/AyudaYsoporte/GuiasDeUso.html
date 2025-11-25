@@ -1,0 +1,56 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block content %}
+<div class="guides-page">
+    <div class="guides-content">
+        <h2 style="text-align: center; margin-bottom: 30px; color: #0b1d3c;">
+            Guías de Uso HandSpeak
+        </h2>
+
+        <p>En HandSpeak, queremos asegurarnos de que todos nuestros usuarios puedan aprovechar al máximo nuestros servicios. A continuación, encontrarás guías detalladas sobre cómo utilizar las distintas funcionalidades de nuestra plataforma.</p>
+
+        <p><strong>Registro y creación de cuenta</strong></p>
+        <p>Para comenzar a utilizar HandSpeak, debes crear una cuenta. Proporciona información válida y completa para garantizar el correcto funcionamiento de los servicios. Una vez registrado, recibirás un correo de confirmación.</p>
+
+        <p><strong>Exploración de contenidos</strong></p>
+        <p>Nuestra plataforma ofrece múltiples recursos y contenidos interactivos. Navega a través de las secciones disponibles y utiliza los filtros de búsqueda para encontrar lo que necesites de manera rápida y eficiente.</p>
+
+        <p><strong>Interacción con servicios</strong></p>
+        <p>Puedes interactuar con los servicios disponibles enviando consultas, participando en actividades, descargando recursos o utilizando herramientas interactivas. Asegúrate de seguir las instrucciones de cada sección para obtener los mejores resultados.</p>
+
+        <p><strong>Gestión de perfil y configuración</strong></p>
+        <p>Accede a tu perfil para actualizar tus datos, cambiar preferencias de usuario y configurar notificaciones. Mantener tu información actualizada garantiza una experiencia personalizada y segura.</p>
+
+        <p><strong>Resolución de problemas comunes</strong></p>
+        <p>En caso de encontrar dificultades, consulta nuestra sección de preguntas frecuentes o contacta a nuestro equipo de soporte mediante el correo <a href="mailto:soporte@handspeak.com">soporte@handspeak.com</a>. Nuestro equipo te guiará paso a paso para resolver cualquier inconveniente.</p>
+    </div>
+</div>
+
+<style>
+.guides-page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 15px;
+}
+
+.guides-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.guides-content h2 {
+    color: #0b1d3c;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.guides-content p {
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+</style>
+{% endblock %}
